@@ -11123,6 +11123,12 @@
       "hour": 6,
       "type": "Run",
       "year": 2026
+    },
+    {
+      "date": "2026-12-03",
+      "hour": 6,
+      "type": "Run",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -26159,6 +26165,15 @@
           "distance": 11985.5,
           "elevation_gain": 86.0,
           "moving_time": 3534.0
+        },
+        "2026-12-03": {
+          "activity_ids": [
+            21213780521
+          ],
+          "count": 1,
+          "distance": 15298.9,
+          "elevation_gain": 19.0,
+          "moving_time": 5297.0
         }
       },
       "Swim": {
@@ -26437,7 +26452,7 @@
       }
     }
   },
-  "generated_at": "2026-12-03T06:06:29.673795+00:00",
+  "generated_at": "2026-12-04T14:15:21.509873+00:00",
   "type_meta": {
     "OtherSports": {
       "accent": "#f5c2ff",

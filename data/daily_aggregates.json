@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T06:06:29.603417+00:00",
+  "generated_at": "2026-12-04T14:15:21.461025+00:00",
   "years": {
     "2020": {
       "OtherSports": {
@@ -15034,6 +15034,15 @@
           "distance": 11985.5,
           "elevation_gain": 86.0,
           "moving_time": 3534.0
+        },
+        "2026-12-03": {
+          "activity_ids": [
+            21213780521
+          ],
+          "count": 1,
+          "distance": 15298.9,
+          "elevation_gain": 19.0,
+          "moving_time": 5297.0
         }
       },
       "Swim": {
