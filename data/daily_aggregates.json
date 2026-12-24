@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T13:00:44.661543+00:00",
+  "generated_at": "2026-12-24T13:08:52.683170+00:00",
   "years": {
     "2020": {
       "OtherSports": {
@@ -12686,6 +12686,15 @@
           "distance": 0.0,
           "elevation_gain": 0.0,
           "moving_time": 1201.0
+        },
+        "2026-12-23": {
+          "activity_ids": [
+            21444390995
+          ],
+          "count": 1,
+          "distance": 5222.2,
+          "elevation_gain": 0.0,
+          "moving_time": 3813.0
         }
       },
       "Ride": {
@@ -15471,6 +15480,15 @@
           "distance": 0.0,
           "elevation_gain": 0.0,
           "moving_time": 3688.0
+        },
+        "2026-12-23": {
+          "activity_ids": [
+            21443689744
+          ],
+          "count": 1,
+          "distance": 0.0,
+          "elevation_gain": 0.0,
+          "moving_time": 1830.0
         }
       }
     }
